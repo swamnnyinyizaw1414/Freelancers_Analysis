@@ -1,4 +1,4 @@
-<p align="center"> <img src="dashboard.png" alt="Freelancer Dashboard" width="700"/> </p>
+<p align="center"> <img src="dashboard.jpg" alt="Freelancer Dashboard" width="700"/> </p>
 
 This project explores insights from a simulated freelancer dataset of 1,000 freelancers worldwide.
 The interactive dashboard uncovers trends in hourly rates, ratings, customer satisfaction, and skill demand across different skills and genders.
